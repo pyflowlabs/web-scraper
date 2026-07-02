@@ -8,6 +8,8 @@ rate-limit concerns.
 For every book it collects the title, price, currency, rating (1 to 5), availability, the product URL
 and the cover image URL.
 
+![Scraped book data opened in a spreadsheet](docs/output-main.png)
+
 ## How it works
 
 The scraper visits the catalogue page by page. On each page it reads every book entry, pulls out the
@@ -78,6 +80,12 @@ Tipping the Velvet,53.74,£,1,In stock,https://books.toscrape.com/catalogue/tipp
   }
 ]
 ```
+
+Every row also carries the full product-page URL and the cover-image URL:
+
+![Product page URLs in the output](docs/output-urls.png)
+
+![Cover image URLs in the output](docs/output-images.png)
 
 ## Layout
 
